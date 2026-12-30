@@ -221,3 +221,38 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific exclusions
+
+# Python environment
+.venv/
+venv/
+
+# Datasets
+/data/
+/datasets/
+
+# Model weights and checkpoints
+*.ckpt
+*.pth
+*.pt
+/checkpoints/
+
+# Training outputs
+/logs/
+/lightning_logs/
+/Trainings/
+
+# Temporary experiments
+/scratch/
+/private/
+/temp/
+
+# Personal and sensitive files
+.env
+.env.*
+personal_notes.txt
+
+# IDE settings
+.vscode/
+.idea/
